@@ -1,5 +1,5 @@
 id: ambient_labs:ambient_light
-version: 1.2.1
+version: 2.0.0
 name: Ambient Light
 description: Reads an ambient light sensor, reports illuminance in lux with a dark/bright state and publishes the readings to a bundled MQTT broker.
 category: miscellaneous
@@ -7,7 +7,7 @@ author: Dario Sammaruga
 author_handle: dsammaruga
 brick_repo: https://github.com/dsammaruga/ambient-light-brick
 license: MPL-2.0
-min_app_cli: 0.14.0
+min_app_cli: 0.15.0
 icon: 💡
 supported_boards: [unoq, ventunoq]
 ports: [1883]

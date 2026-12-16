@@ -6,7 +6,7 @@ import json
 
 import paho.mqtt.client as mqtt
 from arduino.app_utils import App
-from ambient_light import AmbientLight
+from ambient_labs.ambient_light import AmbientLight
 
 TOPIC = "ambient_light/readings"
 

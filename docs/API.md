@@ -1,6 +1,6 @@
 # Ambient Light API
 
-`from ambient_light import AmbientLight`
+`from ambient_labs.ambient_light import AmbientLight`
 
 ## `Reading`
 

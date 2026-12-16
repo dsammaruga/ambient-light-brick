@@ -28,7 +28,7 @@ The Ambient Light Brick allows you to:
 
 ```python
 from arduino.app_utils import App
-from ambient_light import AmbientLight
+from ambient_labs.ambient_light import AmbientLight
 
 def on_reading(reading):
     print(f"{reading['lux']} lux -> {reading['state']}")
@@ -42,7 +42,7 @@ App.run()
 
 ```python
 from arduino.app_utils import App
-from ambient_light import AmbientLight
+from ambient_labs.ambient_light import AmbientLight
 
 def read_lux():
     raw = 700  # replace with the value read from the sensor
